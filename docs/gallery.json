@@ -1,6 +1,15 @@
 {
   "photos": [
     {
+      "id": "78963d44a3494bada22b",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-11-28 14:23",
+      "url": "photos/2026-11-28-78963d44a3494bada22b.jpg",
+      "thumb": "photos/thumbs/2026-11-28-78963d44a3494bada22b.jpg"
+    },
+    {
       "id": "e574feb5ffbf4fc3c988",
       "title": "Visitor at Power Line",
       "type": "Other",
