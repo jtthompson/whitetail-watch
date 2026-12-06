@@ -1,6 +1,69 @@
 {
   "photos": [
     {
+      "id": "3f50ee5dd53f9fd00766",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:59",
+      "url": "photos/2026-12-05-3f50ee5dd53f9fd00766.jpg",
+      "thumb": "photos/thumbs/2026-12-05-3f50ee5dd53f9fd00766.jpg"
+    },
+    {
+      "id": "c0639976529018aba191",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:58",
+      "url": "photos/2026-12-05-c0639976529018aba191.jpg",
+      "thumb": "photos/thumbs/2026-12-05-c0639976529018aba191.jpg"
+    },
+    {
+      "id": "56f27249ee664ec542ed",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-05 22:54",
+      "url": "photos/2026-12-05-56f27249ee664ec542ed.jpg",
+      "thumb": "photos/thumbs/2026-12-05-56f27249ee664ec542ed.jpg"
+    },
+    {
+      "id": "2707d632dc393824691c",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:52",
+      "url": "photos/2026-12-05-2707d632dc393824691c.jpg",
+      "thumb": "photos/thumbs/2026-12-05-2707d632dc393824691c.jpg"
+    },
+    {
+      "id": "1ac5141705c7441ba207",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:46",
+      "url": "photos/2026-12-05-1ac5141705c7441ba207.jpg",
+      "thumb": "photos/thumbs/2026-12-05-1ac5141705c7441ba207.jpg"
+    },
+    {
+      "id": "994af20a27f3828a4923",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:19",
+      "url": "photos/2026-12-05-994af20a27f3828a4923.jpg",
+      "thumb": "photos/thumbs/2026-12-05-994af20a27f3828a4923.jpg"
+    },
+    {
+      "id": "79d73b53c2880a16609b",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-05 22:18",
+      "url": "photos/2026-12-05-79d73b53c2880a16609b.jpg",
+      "thumb": "photos/thumbs/2026-12-05-79d73b53c2880a16609b.jpg"
+    },
+    {
       "id": "bed57b0bedb393aad209",
       "title": "Visitor at Feeder",
       "type": "Other",
