@@ -1,6 +1,51 @@
 {
   "photos": [
     {
+      "id": "ebce5c988aee9e042b1f",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-08 19:54",
+      "url": "photos/2026-12-08-ebce5c988aee9e042b1f.jpg",
+      "thumb": "photos/thumbs/2026-12-08-ebce5c988aee9e042b1f.jpg"
+    },
+    {
+      "id": "33f44468c99b1d42ab4e",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-08 19:53",
+      "url": "photos/2026-12-08-33f44468c99b1d42ab4e.jpg",
+      "thumb": "photos/thumbs/2026-12-08-33f44468c99b1d42ab4e.jpg"
+    },
+    {
+      "id": "aef6f93c57dc2c794f38",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-08 19:50",
+      "url": "photos/2026-12-08-aef6f93c57dc2c794f38.jpg",
+      "thumb": "photos/thumbs/2026-12-08-aef6f93c57dc2c794f38.jpg"
+    },
+    {
+      "id": "68a66e6b69126d136fc4",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-08 19:48",
+      "url": "photos/2026-12-08-68a66e6b69126d136fc4.jpg",
+      "thumb": "photos/thumbs/2026-12-08-68a66e6b69126d136fc4.jpg"
+    },
+    {
+      "id": "fb72020dbc733caef7cc",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-08 19:08",
+      "url": "photos/2026-12-08-fb72020dbc733caef7cc.jpg",
+      "thumb": "photos/thumbs/2026-12-08-fb72020dbc733caef7cc.jpg"
+    },
+    {
       "id": "211fbe9b9457660dae04",
       "title": "Visitor at Feeder",
       "type": "Other",
