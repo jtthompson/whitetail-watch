@@ -1,6 +1,69 @@
 {
   "photos": [
     {
+      "id": "f9aa8e39eaa01289e2b6",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:51",
+      "url": "photos/2026-12-11-f9aa8e39eaa01289e2b6.jpg",
+      "thumb": "photos/thumbs/2026-12-11-f9aa8e39eaa01289e2b6.jpg"
+    },
+    {
+      "id": "464f358362cef59652d5",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:47",
+      "url": "photos/2026-12-11-464f358362cef59652d5.jpg",
+      "thumb": "photos/thumbs/2026-12-11-464f358362cef59652d5.jpg"
+    },
+    {
+      "id": "060a950e85e729198a00",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:46",
+      "url": "photos/2026-12-11-060a950e85e729198a00.jpg",
+      "thumb": "photos/thumbs/2026-12-11-060a950e85e729198a00.jpg"
+    },
+    {
+      "id": "b8a01cbde2f8fc97a857",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:45",
+      "url": "photos/2026-12-11-b8a01cbde2f8fc97a857.jpg",
+      "thumb": "photos/thumbs/2026-12-11-b8a01cbde2f8fc97a857.jpg"
+    },
+    {
+      "id": "fe9b76b012aa9ca58204",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:44",
+      "url": "photos/2026-12-11-fe9b76b012aa9ca58204.jpg",
+      "thumb": "photos/thumbs/2026-12-11-fe9b76b012aa9ca58204.jpg"
+    },
+    {
+      "id": "bcd170bd266c1ee8919a",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:44",
+      "url": "photos/2026-12-11-bcd170bd266c1ee8919a.jpg",
+      "thumb": "photos/thumbs/2026-12-11-bcd170bd266c1ee8919a.jpg"
+    },
+    {
+      "id": "93bf2b57e7f3b54cc6a7",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 08:43",
+      "url": "photos/2026-12-11-93bf2b57e7f3b54cc6a7.jpg",
+      "thumb": "photos/thumbs/2026-12-11-93bf2b57e7f3b54cc6a7.jpg"
+    },
+    {
       "id": "02d2d46cab68994b954d",
       "title": "Visitor at Feeder",
       "type": "Other",
