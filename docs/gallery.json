@@ -1,6 +1,60 @@
 {
   "photos": [
     {
+      "id": "02d2d46cab68994b954d",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:20",
+      "url": "photos/2026-12-11-02d2d46cab68994b954d.jpg",
+      "thumb": "photos/thumbs/2026-12-11-02d2d46cab68994b954d.jpg"
+    },
+    {
+      "id": "b2fb0c213a85e73a50e6",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:17",
+      "url": "photos/2026-12-11-b2fb0c213a85e73a50e6.jpg",
+      "thumb": "photos/thumbs/2026-12-11-b2fb0c213a85e73a50e6.jpg"
+    },
+    {
+      "id": "a571f40c0e6e04de5eda",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:16",
+      "url": "photos/2026-12-11-a571f40c0e6e04de5eda.jpg",
+      "thumb": "photos/thumbs/2026-12-11-a571f40c0e6e04de5eda.jpg"
+    },
+    {
+      "id": "1cff4634b10caf1e32af",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:16",
+      "url": "photos/2026-12-11-1cff4634b10caf1e32af.jpg",
+      "thumb": "photos/thumbs/2026-12-11-1cff4634b10caf1e32af.jpg"
+    },
+    {
+      "id": "07a8e7443a9013f7ed36",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:13",
+      "url": "photos/2026-12-11-07a8e7443a9013f7ed36.jpg",
+      "thumb": "photos/thumbs/2026-12-11-07a8e7443a9013f7ed36.jpg"
+    },
+    {
+      "id": "635bda9b774752d75538",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-11 05:13",
+      "url": "photos/2026-12-11-635bda9b774752d75538.jpg",
+      "thumb": "photos/thumbs/2026-12-11-635bda9b774752d75538.jpg"
+    },
+    {
       "id": "f538dcea8ddc54e44701",
       "title": "Visitor at Feeder",
       "type": "Other",
