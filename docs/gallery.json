@@ -1,6 +1,15 @@
 {
   "photos": [
     {
+      "id": "dffa6b7684e3fec83f0c",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-12 12:59",
+      "url": "photos/2026-12-12-dffa6b7684e3fec83f0c.jpg",
+      "thumb": "photos/thumbs/2026-12-12-dffa6b7684e3fec83f0c.jpg"
+    },
+    {
       "id": "9d74c7509ae720666c5a",
       "title": "Visitor at Feeder",
       "type": "Other",
