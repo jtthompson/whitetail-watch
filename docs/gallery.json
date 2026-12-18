@@ -1,6 +1,33 @@
 {
   "photos": [
     {
+      "id": "4c754c2f195a7561f694",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-18 13:19",
+      "url": "photos/2026-12-18-4c754c2f195a7561f694.jpg",
+      "thumb": "photos/thumbs/2026-12-18-4c754c2f195a7561f694.jpg"
+    },
+    {
+      "id": "d4c5d099561a727a7896",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-18 13:19",
+      "url": "photos/2026-12-18-d4c5d099561a727a7896.jpg",
+      "thumb": "photos/thumbs/2026-12-18-d4c5d099561a727a7896.jpg"
+    },
+    {
+      "id": "a235b25bdebcb4a865e1",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-18 13:15",
+      "url": "photos/2026-12-18-a235b25bdebcb4a865e1.jpg",
+      "thumb": "photos/thumbs/2026-12-18-a235b25bdebcb4a865e1.jpg"
+    },
+    {
       "id": "baf4c7579ecfca942540",
       "title": "Visitor at Power Line",
       "type": "Other",
