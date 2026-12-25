@@ -1,6 +1,15 @@
 {
   "photos": [
     {
+      "id": "27413aa7d188684604fd",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-25 03:06",
+      "url": "photos/2026-12-25-27413aa7d188684604fd.jpg",
+      "thumb": "photos/thumbs/2026-12-25-27413aa7d188684604fd.jpg"
+    },
+    {
       "id": "7caf1c93e8fe8c8ddf0d",
       "title": "Visitor at Power Line",
       "type": "Other",
