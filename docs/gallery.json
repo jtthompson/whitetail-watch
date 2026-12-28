@@ -1,6 +1,42 @@
 {
   "photos": [
     {
+      "id": "1eb7cfcf3a1a5b4cb97a",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-28 15:20",
+      "url": "photos/2026-12-28-1eb7cfcf3a1a5b4cb97a.jpg",
+      "thumb": "photos/thumbs/2026-12-28-1eb7cfcf3a1a5b4cb97a.jpg"
+    },
+    {
+      "id": "403ff28ef0364ce8bd5f",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-28 15:13",
+      "url": "photos/2026-12-28-403ff28ef0364ce8bd5f.jpg",
+      "thumb": "photos/thumbs/2026-12-28-403ff28ef0364ce8bd5f.jpg"
+    },
+    {
+      "id": "31e3c3c90cec5d6cf8d4",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-28 15:12",
+      "url": "photos/2026-12-28-31e3c3c90cec5d6cf8d4.jpg",
+      "thumb": "photos/thumbs/2026-12-28-31e3c3c90cec5d6cf8d4.jpg"
+    },
+    {
+      "id": "fa1963307ce8afdb5e26",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2026-12-28 15:12",
+      "url": "photos/2026-12-28-fa1963307ce8afdb5e26.jpg",
+      "thumb": "photos/thumbs/2026-12-28-fa1963307ce8afdb5e26.jpg"
+    },
+    {
       "id": "91d098e53f8c6217b10d",
       "title": "Visitor at Power Line",
       "type": "Other",
