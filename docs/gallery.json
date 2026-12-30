@@ -1,6 +1,24 @@
 {
   "photos": [
     {
+      "id": "f14fa19252e837145d27",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-29 17:54",
+      "url": "photos/2026-12-29-f14fa19252e837145d27.jpg",
+      "thumb": "photos/thumbs/2026-12-29-f14fa19252e837145d27.jpg"
+    },
+    {
+      "id": "8793074115f77e9f7e9f",
+      "title": "Visitor at Feeder",
+      "type": "Other",
+      "camera": "Feeder",
+      "captured_at": "2026-12-29 17:54",
+      "url": "photos/2026-12-29-8793074115f77e9f7e9f.jpg",
+      "thumb": "photos/thumbs/2026-12-29-8793074115f77e9f7e9f.jpg"
+    },
+    {
       "id": "0c8892a6a7c3bcff31d4",
       "title": "Visitor at Feeder",
       "type": "Other",
