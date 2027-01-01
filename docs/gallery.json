@@ -1,6 +1,15 @@
 {
   "photos": [
     {
+      "id": "28ada831a34125ccac6c",
+      "title": "Visitor at Power Line",
+      "type": "Other",
+      "camera": "Power Line",
+      "captured_at": "2027-01-01 09:46",
+      "url": "photos/2027-01-01-28ada831a34125ccac6c.jpg",
+      "thumb": "photos/thumbs/2027-01-01-28ada831a34125ccac6c.jpg"
+    },
+    {
       "id": "7612133fa284bb6c39d6",
       "title": "Visitor at Feeder",
       "type": "Other",
